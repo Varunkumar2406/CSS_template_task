@@ -1,0 +1,24 @@
+.container1{
+    /* border-style: solid; */
+    padding-left: 250px;
+}
+.child3{
+    display : inline-block;
+    /* border-style: solid; */
+    width: 500px;
+    height: 600px;
+    
+
+
+}
+.child4{
+    display: inline-block;
+    /* border-style: solid; */
+    width: 500px;
+    height: 600px;
+
+}
+img{
+    width: 100%;
+    height: 100%;
+}
